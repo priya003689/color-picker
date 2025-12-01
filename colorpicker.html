@@ -1,0 +1,37 @@
+<html>
+<head>
+    <title>Color Picker</title>
+    <style>
+        .color-picker-container {
+            text-align: center;
+            margin-top: 50px;
+        }
+        input[type="color"] {
+            width: 200px;
+            height: 200px;
+            border: none;
+        }
+        .color-display {
+            margin-top: 20px;
+            font-size: 24px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="color-picker-container">
+        <h2>Pick a Color</h2>
+        <input type="color" id="colorPicker" onchange="updateColor()">
+        <div id="colorDisplay" class="color-display">#000000</div>
+    </div>
+
+    <script>
+        function updateColor() {
+            const color = document.getElementById("colorPicker").value;
+            document.getElementById("colorDisplay").textContent = color;
+            document.body.style.backgroundColor = color;
+        }
+    </script>
+
+</body>
+</html>
